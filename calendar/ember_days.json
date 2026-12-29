@@ -151,6 +151,35 @@
                 "gospel":"Luke 4:38-44"
             }
         }
+    },
+    "september": {
+        "Wednesday": {
+            "introit": "<p>Ant. SING A- || loud to God | our | strength *<br />    Make a joyful shout to the | God | of | Ja- | cob.<br />|| Raise a song and strike the | tim- | brel *<br />    The pleasant | harp | with | the | lute.</p><p>Psalm. || This he ordained in Joseph for a testimony, when he went out through the land of | <em>Egypt</em> | - *<br />    where I heard a language which I | un- | der | stood | not.</p><p>GLO-RY || be to the Father and to the | Son | - *<br />    and to | the | Ho- | ly | Ghost.<br />AS IT || was in the beginning, is now, and ever | shall | be *<br />    world with- | out | end. | A- | men.</p><p>(Ant. Repeated.)</p>",
+            "collect": "We beseech Thee, O Lord, that our weakness may be upheld by Thy healing mercy, so that what of itself is falling into ruin may be restored by Thy clemency. Through Jesus Christ, Thy Son, our Lord... Amen.",
+            "gradual": "<p>|| Blessed is the nation whose God is the | Lord | - *<br />    the people whom the Lord hath chosen for His | in- | her- | i- | tance.<br />|| By the word of the Lord the heavens were es- | tab- | lished *<br />    and all the power of them by the | <em>spirit</em> | of | His | mouth.</p>",
+            "readings": {
+                "epistle": "Amos 9:13-15",
+                "gospel": "Mark 9:16-28"
+            }
+        },
+        "Friday": {
+            "introit": "<p>RE- - JOICE - || with Jerusalem, and | be | glad | with | her, *<br />    All | you | who | love | her; -<br />|| Rejoice | for | joy | with | her, *<br />    All you | who | mourn | for | her. - (Isaiah 66:10)<br />|| I was glad when | they | said | to | me, *<br />    “Let us go into the | house | of | the | Lord.” -<br />|| Our feet | have | been | stand- | ing *<br />    Within your gates, O | Je- | ru- | sa- | lem! -<br />|| Pray for the peace of | Je- | ru- | sa- | lem: *<br />    “May they pros- | per | who | love | you.” -<br />|| For the sake of my brethren and companions, | I | will | now | say, *<br />    “Peace | be | with- | in | you.” - (Psalm 122:1, 2, 6, and 8)</p>",
+            "collect": "Grant, we beseech Thee, Almighty God, that we, who for our evil deeds do worthily deserve to be punished, by the comfort of Thy grace may mercifully be relieved; through Jesus Christ, Thy Son, our Lord, Who liveth and reigneth with Thee and the Holy Ghost, ever one God, world without end. Amen.",
+            "gradual": "<p>|| I was glad when | they | said | to | me, *<br />    “Let us go into the | house | of | the | <strong>Lord.”</strong> -<br />|| Peace be | with- | in | your | walls, *<br />    Prosperity within | your | pa- | la- | <strong>ces.</strong> - <em>(Psalm 122:1, 7)</em></p>",
+            "readings": {
+                "epistle": "Hosea 14:1-9",
+                "gospel": "Luke 7:38-50"
+            }
+        },
+        "Saturday": {
+            "introit": "<p>Ant. COME LET || us adore God, and fall down before the | Lord | - *<br />    let us weep before Him who made us; for He is | the | Lord | our | God.</p><p>Psalm. || Come let us praise the Lord | with | joy *<br />    let us joyfully sing to | God | our | Sav- | ior.</p><p>GLO-RY || be to the Father and to the | Son | - *<br />    and to | the | Ho- | ly | Ghost.<br />AS IT || was in the beginning, is now, and ever | shall | be *<br />    world with- | out | end. | A- | men.</p><p>(Ant. Repeated.)</p>",
+            "collect": "We beseech Thee, O Lord, that our weakness may be upheld by Thy healing mercy, so that what of itself is falling into ruin may be restored by Thy clemency. Through Jesus Christ, Thy Son, our Lord... Amen.",
+            "gradual": "<p>|| Forgive us our sins, O Lord; lest they should say at any time among the | Gen- | tiles *<br />    — | Where | is | their | God?<br />|| Help us, O God our | Sav- | ior *<br />    and for the glory of Thy Name, O Lord | de- | liv- | er | us.</p>",
+            "readings": {
+                "epistle": "Hebrews 9:2-12",
+                "gospel": "Luke 13:6-17",
+                "OT": "Leviticus 23:26-32"
+            }
+        }
     }
-    
 }
